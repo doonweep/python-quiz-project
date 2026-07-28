@@ -16,16 +16,24 @@ def quiz(score, name):
 
   print("Your score is now", score)
 
-  answer1 = input("What is the largest country in the world?: ")
-  if answer1 == "Russia":
+  answer2 = input("What is the largest country in the world?: ")
+  if answer2 == "Russia":
     print("You got it right!")
     score = score + 1
   else: print("You got it wrong!")
 
   print("Your score is now", score)
 
-  answer2 = input("Which country has the largest human population?: ")
-  if answer2 == "India":
+  answer3 = input("Which country has the largest human population?: ")
+  if answer3 == "India":
+    print("You got it right!")
+    score = score + 1
+  else: print("You got it wrong!")
+
+  print("Your score is now", score)
+
+  answer4 = input("Which country is the smallest by land size?: ")
+  if answer4 == "Vatican City":
     print("You got it right!")
     score = score + 1
   else: print("You got it wrong!")
